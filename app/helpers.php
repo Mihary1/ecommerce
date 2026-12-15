@@ -4,7 +4,7 @@ function page(string $vue, array $donnees = []): void
 {
     Flight::set('flight.views.path', __DIR__ . '/views');
 
-    $categories = $donnees['categories'] ?? [];
+    $categories = liste_categories();
 
     Flight::render('partials/header', ['categories' => $categories], 'header');
     Flight::render('partials/footer', [], 'footer');
